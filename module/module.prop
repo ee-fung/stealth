@@ -1,0 +1,6 @@
+id=stealth
+name=Stealth
+version=0.1.0
+versionCode=1
+author=逸风
+description=Globally hides selected app data directories from other apps and keeps the USB debug property at the expected value.

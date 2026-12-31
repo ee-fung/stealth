@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/stealth-rules",
+    "crates/stealth-zygisk",
+    "crates/stealth-payload",
+    "crates/stealth-loader",
+    "crates/stealth-watchdog",
+    "xtask",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+panic = "abort"
+lto = true

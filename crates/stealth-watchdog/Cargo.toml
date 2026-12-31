@@ -1,0 +1,12 @@
+[package]
+name = "stealth-watchdog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "stealth-watchdog"
+path = "src/main.rs"
+
+[target.'cfg(target_os = "android")'.dependencies]
+libc = "0.2"

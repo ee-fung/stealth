@@ -1,0 +1,12 @@
+[package]
+name = "stealth-payload"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+libc = "0.2"
+stealth-rules = { path = "../stealth-rules" }
